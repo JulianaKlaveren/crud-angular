@@ -1,0 +1,39 @@
+/* You can add global styles to this file, and also import other style files */
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+}
+.mt-5{
+  margin-top: 5px;
+  
+}
+.mt-20 {
+  margin-top: 20px;
+}
+
+.mt-40 {
+  margin-top: 40px;
+
+}
+
+.mt-60 {
+  margin-top: 60px;
+}   
+
+.full-width {
+  width: 100%;
+}   
+
+.ml-50 {
+  margin-left: 5px;
+}
+
+.mp-5 {
+  margin: 5px;
+}
+
+
+
+
